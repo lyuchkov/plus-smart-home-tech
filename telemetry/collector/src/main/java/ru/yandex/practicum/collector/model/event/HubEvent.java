@@ -2,14 +2,10 @@ package ru.yandex.practicum.collector.model.event;
 
 import com.fasterxml.jackson.annotation.JsonSubTypes;
 import com.fasterxml.jackson.annotation.JsonTypeInfo;
-import jakarta.validation.constraints.NotBlank;
-import jakarta.validation.constraints.NotNull;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.ToString;
 import ru.yandex.practicum.collector.model.type.DeviceType;
-
-import java.time.Instant;
 
 
 @JsonTypeInfo(
@@ -29,6 +25,5 @@ import java.time.Instant;
 @ToString
 public abstract class HubEvent extends Event {
 
-    @NotNull
     private DeviceType deviceType;
 }

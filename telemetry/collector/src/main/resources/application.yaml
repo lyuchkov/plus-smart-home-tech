@@ -3,9 +3,9 @@ spring:
       name: collector
 ---
 server:
-  port: 8080
 ---
 spring:
+  port: 8081
   kafka:
     bootstrap-servers: localhost:9092
 

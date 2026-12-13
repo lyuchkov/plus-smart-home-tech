@@ -15,9 +15,7 @@ public abstract class Event {
     @NotBlank
     private String hubId;
 
-
     private Instant timestamp = Instant.now();
 
-    @NotBlank
     private String id;
 }

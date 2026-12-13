@@ -1,13 +1,11 @@
 package ru.yandex.practicum.collector.model.event.sensor;
 
-import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.NotNull;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.EqualsAndHashCode;
 import lombok.NoArgsConstructor;
 import ru.yandex.practicum.collector.model.type.SensorEventType;
-
-import java.time.Instant;
 
 @EqualsAndHashCode(callSuper = true)
 @Data
@@ -15,18 +13,10 @@ import java.time.Instant;
 @AllArgsConstructor
 public class TemperatureSensorEvent extends SensorEvent {
 
-    @NotBlank
-    private String id;
-
-    @NotBlank
-    private String hubId;
-
-    private Instant timestamp = Instant.now();
-
-    @NotBlank
+    @NotNull
     private Integer temperatureC;
 
-    @NotBlank
+    @NotNull
     private Integer temperatureF;
 
     private final SensorEventType type = SensorEventType.LIGHT_SENSOR_EVENT;
